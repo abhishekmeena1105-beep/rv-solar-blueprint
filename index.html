@@ -535,7 +535,23 @@ section:not(.navy):after{content:'';position:absolute;left:-120px;bottom:-160px;
 <div class="tile rise d4" style="padding:40px 36px;"><svg class="ic" style="width:96px;height:96px;"><use href="#i-hand"/></svg><h3>Partner channel</h3><p>Architects, electrical contractors, builders and CAs refer projects for a fee. One partner, many roofs.</p></div>
 <div class="tile rise d6" style="padding:40px 36px;"><svg class="ic" style="width:96px;height:96px;"><use href="#i-play"/></svg><h3>Founder story for Rupesh bhai</h3><p>An Aap Karte Kya Ho feature that puts R V in front of the very founders we're pitching.</p></div>
 </div>
-<div class="brandbar"><svg style="width:30px;height:30px"><use href="#i-solar"/></svg>R V Power &amp; Infra · Solar Growth Plan</div></section></template><template id="t21"><section id="close" class="navy" data-nobar="1">
+<div class="brandbar"><svg style="width:30px;height:30px"><use href="#i-solar"/></svg>R V Power &amp; Infra · Solar Growth Plan</div></section></template><template id="t21"><section id="bigplay" class="navy">
+<p class="eyebrow rise">Phase 3 · Play big</p>
+<h2 class="rise d1">Small orders build the engine. <span class="hl">Big projects build the company.</span></h2>
+<div style="display:grid;grid-template-columns:420px 1fr;gap:30px;margin-top:34px;align-items:stretch;">
+<div class="tile slideL d2" style="padding:36px;gap:14px;"><span class="chip">Play small · this plan</span><svg class="ic"><use href="#i-warehouse"/></svg><h3>Orders of ₹12–15 L</h3><p style="font-size:23px;">Factories, hospitals, schools, societies. A clear engine, clear numbers. <b style="color:#fff">I can run this for you now.</b></p></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;">
+<div class="tile rise d3" style="padding:32px;gap:12px;background:#F28C0F;border-color:#F28C0F;"><svg class="ic" style="--icf:#fff;--ics:#fff;--icw:#F28C0F"><use href="#i-bank"/></svg><h3>Government projects</h3><p style="color:#fff;font-size:21px;">GEDA and state tenders, PM-KUSUM for farmers, PM Surya Ghar in bulk, government and municipal rooftops</p></div>
+<div class="tile rise d4" style="padding:32px;gap:12px;background:#F28C0F;border-color:#F28C0F;"><svg class="ic" style="--icf:#fff;--ics:#fff;--icw:#F28C0F"><use href="#i-building"/></svg><h3>Large private buyers</h3><p style="color:#fff;font-size:21px;">Sanand's auto and semiconductor plants, GIDC estates, big developers: MW-scale rooftop and captive solar</p></div>
+<div class="tile rise d5" style="padding:32px;gap:12px;background:#F28C0F;border-color:#F28C0F;"><svg class="ic" style="--icf:#fff;--ics:#fff;--icw:#F28C0F"><use href="#i-globe"/></svg><h3>R&amp;D and replicate</h3><p style="color:#fff;font-size:21px;">What works in solar worldwide and in every state, from solar villages like Modhera to canal-top solar, then copy it here</p></div>
+</div>
+</div>
+<div class="tile rise d7" style="margin-top:26px;padding:26px 36px;gap:8px;background:rgba(255,255,255,.06);">
+<span class="chip">How we would work on it</span>
+<p style="font-size:23px;line-height:1.5;">This starts at the idea stage: what is being planned, who decides, and who we partner with. I do the research, state by state, and bring the ideas; we sit together and pick. If an idea doesn't fit, we drop it straight away.</p>
+</div>
+<p class="note">All of this is assumption-based, to be worked out together with Rupesh bhai.</p>
+<div class="brandbar"><svg style="width:30px;height:30px"><use href="#i-solar"/></svg>R V Power &amp; Infra · Solar Growth Plan</div></section></template><template id="t22"><section id="close" class="navy" data-nobar="1">
 <div style="display:flex;flex-direction:column;justify-content:center;height:860px;">
 <p class="eyebrow rise">Next step</p>
 <h1 class="rise d1">One meeting.</h1>
@@ -549,7 +565,7 @@ section:not(.navy):after{content:'';position:absolute;left:-120px;bottom:-160px;
 </div>
 </section></template>
 <script>
-const N=22;let cur=0;const stage=document.getElementById('stage');
+const N=23;let cur=0;const stage=document.getElementById('stage');
 function fit(){const uiH=window.innerHeight>500?60:46;const s=Math.min(window.innerWidth/1920,(window.innerHeight-uiH)/1080);stage.style.transform='scale('+s+')';stage.style.marginBottom=uiH+'px';}
 function countUp(el){const to=parseFloat(el.dataset.count),dec=parseInt(el.dataset.dec||0),comma=el.dataset.comma;const t0=performance.now(),dur=1400;
 function fmt(v){let s=v.toFixed(dec);if(comma)s=Number(s).toLocaleString('en-IN');return s;}
